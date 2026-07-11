@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://diamondexchind.com/#organization",
+      "name": "Diamond Exchange",
+      "alternateName": ["DiamondExch", "Diamond Exch", "Diamond Exchange India"],
+      "url": "https://diamondexchind.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://diamondexchind.com/images/logo.png",
+        "width": 940,
+        "height": 395
+      },
+      "image": "https://diamondexchind.com/images/hero.png",
+      "description": "Diamond Exchange is India's most trusted online betting exchange. Get your Diamond Exchange ID instantly via WhatsApp and bet on Cricket, IPL, Football, Tennis, Live Casino and 100+ markets.",
+      "foundingDate": "2020",
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "telephone": "+91-63775-23847",
+        "availableLanguage": ["English", "Hindi"],
+        "contactOption": "TollFree",
+        "areaServed": "IN"
+      },
+      "sameAs": ["https://wa.me/916377523847"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://diamondexchind.com/#website",
+      "url": "https://diamondexchind.com/",
+      "name": "Diamond Exchange",
+      "publisher": { "@id": "https://diamondexchind.com/#organization" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://diamondexchind.com/#webpage",
+      "url": "https://diamondexchind.com/",
+      "name": "Diamond Exchange – Get Your Diamond Exch ID | India's #1 Betting Exchange",
+      "description": "Get your Diamond Exchange ID instantly via WhatsApp. Bet on Cricket, IPL, Football, Live Casino & more. Secure login, instant withdrawals, 24/7 support.",
+      "isPartOf": { "@id": "https://diamondexchind.com/#website" },
+      "about": { "@id": "https://diamondexchind.com/#organization" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://diamondexchind.com/#faq",
+      "isPartOf": { "@id": "https://diamondexchind.com/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Diamond Exchange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Diamond Exchange (DiamondExch) is India's most trusted online betting exchange platform where users can bet on cricket, IPL, football, tennis, and play live casino games. It provides a secure Diamond Exchange ID with full access to all sports and casino markets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to get a Diamond Exchange ID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Getting a Diamond Exchange ID is quick and easy. WhatsApp us, share your details, make your initial deposit via UPI/IMPS/Net Banking, and your ID will be created instantly. No fake agents — we provide IDs directly on our own platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Diamond Exchange safe and trusted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Diamond Exchange uses SSL encryption, provides secure login, and operates with full transparency. Thousands of satisfied users across India trust us, backed by 24/7 customer support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What sports can I bet on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cricket (IPL, Test, T20, ODI), football, tennis, kabaddi, basketball, ice hockey, horse racing, live casino, Teen Patti, Andar Bahar and many more — 100+ markets total."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast are withdrawals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instant withdrawals within minutes via UPI, IMPS or Net Banking — no unnecessary delays, no hidden fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum deposit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very low minimum deposit — accessible to all players. WhatsApp us for current deposit bonuses and welcome offers for new members."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Diamond Exchange offer live betting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — full in-play live betting on cricket, football, tennis and other sports. Markets update in real time so you never miss a winning opportunity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to contact customer support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WhatsApp us at +91 63775 23847. Available 24/7 in English and Hindi for account creation, deposits, withdrawals and all queries."
+          }
+        }
+      ]
+    }
+  ]
+}
